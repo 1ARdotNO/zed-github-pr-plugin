@@ -21,7 +21,7 @@ jobs:
         with:
           persist-credentials: false
       - name: MegaLinter
-        uses: oxsecurity/megalinter/flavors/rust@f2fe8c1cba37091848df3e524066c8c23ef353ed # v10
+        uses: oxsecurity/megalinter/flavors/rust@60c91534e309b15307197f4edf57a548589a87df # v11
         env:
           VALIDATE_ALL_CODEBASE: true
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
